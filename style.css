@@ -13,8 +13,8 @@ body {
     width: 100px
 }
 
-.buddy {
-    color: green
+#buddy {
+    color: green;
 }
 
 .container {
