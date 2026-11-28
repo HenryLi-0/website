@@ -6,7 +6,8 @@ all the sites and tutorials i looked at them, in chronological order
 - https://www.youtube.com/watch?v=salY_Sm6mv4
 - [best practices](https://youtube.com/watch?v=e3jhKg1ozvw)
 - [css](https://www.youtube.com/watch?v=xv-bBxaa7WU)
-- [flexbox](https://www.youtube.com/watch?v=GteJWhCikCk)
+- [css flex](https://www.youtube.com/watch?v=GteJWhCikCk)
+- [css grid](https://www.youtube.com/watch?v=EiNiSFIPIQE)
 
 headers? articles? footers?
 
