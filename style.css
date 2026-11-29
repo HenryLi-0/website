@@ -68,11 +68,13 @@ body {
 }
 
 
-#titleImage {
+#titleBanner {
     align-self: center;
-    width: 75vw;
-    height: 25vh;
+    width: 80vw;
+    height: 16vw;
     object-fit: cover;
+    outline-style: groove;
+    outline-width: 0.25em;
 }
 
 .containerNOTINUSE {
@@ -130,11 +132,17 @@ body {
 
 .w95body {
     display: flex;
-    width: 100%;
+    width: 80%;
+    margin: 10%;
     height: auto;
     background-color: #c3c3c3;
     align-items: center;
     justify-content: left;
+}
+
+.complete {
+    width: 100%;
+    margin: 0%;
 }
 
 .w95cornerTab {
@@ -183,7 +191,7 @@ footer {
     margin: 5vh auto 0 auto;
     align-items: center;
     background-color: #00000070;
-    width: 75vw;
+    width: 80vw;
 }
 
 #footerContainer {
