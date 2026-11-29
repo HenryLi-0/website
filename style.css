@@ -2,13 +2,18 @@
     width: 200px;
 } */
 
+@font-face {
+    font-family: "pixel";
+    src: url("fonts/GeistPixel.ttf") format("truetype");
+}
+
 body {
     text-align: center;
-    font-family: sans-serif;
+    font-family: "pixel";
     background: azure;
-    color: purple;
+    color: white;
     
-    background-color: #00000060;
+    background-color: #00000044;
     background-image: url("images/bg.png"), url("images/grid.png");
     background-blend-mode: darken, multiply;
     background-size: auto, auto;

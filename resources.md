@@ -13,7 +13,8 @@ headers? articles? footers?
 
 a div?
 
-
+fonts:
+- https://fonts.google.com/share?selection.family=Geist+Pixel
 
 might watch someday
 - https://www.youtube.com/watch?v=Z4pCqK-V_Wo
