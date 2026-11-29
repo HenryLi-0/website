@@ -9,6 +9,29 @@
     font-style: normal;
 }
 
+h1 {
+    font-weight: normal;
+    margin: 0;
+    font-size: 1.25em;
+    text-decoration: underline;
+}
+
+h2 {
+    font-weight: normal;
+    margin: 0;
+    font-size: 1em;
+}
+
+p {
+    margin: 0;
+    font-size: 0.8em;
+    color: #d6d6d6;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
 body {
     text-align: center;
     font-family: "pixel";
@@ -26,20 +49,13 @@ body {
     height: 5000px;
 }
 
-footer {
-    align-items: center;
-    background-color: #00000044;
-}
+
 
 #titleImage {
     align-self: center;
-    width: 80vw;
+    width: 95vw;
     height: 20vh;
     object-fit: cover;
-}
-
-#buddy {
-    color: green;
 }
 
 .containerNOTINUSE {
@@ -63,9 +79,28 @@ footer {
     align-items: stretch; */
 }
 
+/* FOOTER STUFFS ------------------------------------------*/
+
+footer {
+    align-items: center;
+    background-color: #00000070;
+    width: 95vw;
+}
+
 #footerContainer {
-    padding-top: 3vh;
+    padding: 5vh;
     /* border: 10px solid black; */
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 10fr 1fr;
+    display: grid;
+    justify-content: center;
+    column-gap: 2vh;
+}
+
+
+/* #footerContainer {
+    padding-top: 3vh;
+    padding-bottom: 5vh;
 
     display: grid;
     grid-template-rows: repeat(2, 1fr);
@@ -74,17 +109,9 @@ footer {
         'name repos extras'
         'aboutText repos extras';
     gap: 1vh;
-}
+} */
 
-.large {
-    font-size: 1.25em;
-}
-
-.small {
-    font-size: 0.75em;
-}
-
-.box {
+/* .box {
     display: grid;
     width: 100px;
     height: 100px;
@@ -95,22 +122,10 @@ footer {
     border-radius: 15px;
 
     border-style: outset;
-}
+} */
 
-#boxName {
-    grid-area: name;
-}
-
-#boxText {
-    grid-area: aboutText;
-}
-
-#boxRepo {
-    display: grid;
-    grid-area: repos;
-}
-
-#boxExtras {
-    display: grid;
-    grid-area: extras;
+#rockbottom {
+    align-self: center;
+    padding-bottom: 3vh;
+    text-decoration: overline;
 }
