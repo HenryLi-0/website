@@ -53,8 +53,8 @@ body {
 
 #titleImage {
     align-self: center;
-    width: 95vw;
-    height: 20vh;
+    width: 80vw;
+    height: 25vh;
     object-fit: cover;
 }
 
@@ -82,9 +82,10 @@ body {
 /* FOOTER STUFFS ------------------------------------------*/
 
 footer {
+    margin: auto;
     align-items: center;
     background-color: #00000070;
-    width: 95vw;
+    width: 80vw;
 }
 
 #footerContainer {
