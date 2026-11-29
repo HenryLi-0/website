@@ -5,12 +5,15 @@
 @font-face {
     font-family: "pixel";
     src: url("fonts/GeistPixel.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
 }
 
 body {
     text-align: center;
     font-family: "pixel";
-    background: azure;
+    /* background: azure; */
+    font-size: 1em;
     color: white;
     
     background-color: #00000044;
@@ -23,15 +26,23 @@ body {
     height: 5000px;
 }
 
+footer {
+    align-items: center;
+    background-color: #00000044;
+}
+
 #titleImage {
-    width: 100px
+    align-self: center;
+    width: 80vw;
+    height: 20vh;
+    object-fit: cover;
 }
 
 #buddy {
     color: green;
 }
 
-.container {
+.containerNOTINUSE {
     display: grid;
     grid-template-rows: repeat(3, 100px);
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -46,10 +57,31 @@ body {
     flex-wrap: nowrap;
     row-gap: 1em;
     column-gap: 1em; */
-    grid-auto-rows: 100px;
-    grid-auto-columns: 100px;
+    /* grid-auto-rows: 100px;
+    grid-auto-columns: 100px; */
     /* justify-items: stretch;
     align-items: stretch; */
+}
+
+#footerContainer {
+    padding-top: 3vh;
+    /* border: 10px solid black; */
+
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        'name repos extras'
+        'aboutText repos extras';
+    gap: 1vh;
+}
+
+.large {
+    font-size: 1.25em;
+}
+
+.small {
+    font-size: 0.75em;
 }
 
 .box {
@@ -63,4 +95,22 @@ body {
     border-radius: 15px;
 
     border-style: outset;
+}
+
+#boxName {
+    grid-area: name;
+}
+
+#boxText {
+    grid-area: aboutText;
+}
+
+#boxRepo {
+    display: grid;
+    grid-area: repos;
+}
+
+#boxExtras {
+    display: grid;
+    grid-area: extras;
 }
