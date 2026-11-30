@@ -32,9 +32,9 @@ h3 {
 
 h4 { 
     font-weight: normal;
-    padding: 0 0.6em 0 0.6em;
+    padding: 0 0.5em 0 0.5em;
+    margin: 0.75em 0 0.5em 0;
     font-size: 1em;
-    text-wrap-mode: nowrap;
     text-align: left;
     align-self: stretch;
 }
@@ -58,7 +58,7 @@ p {
 
 .darkLink { /* not sketchy, just darker! */
     text-decoration: underline;
-    color: #3f3fffff;
+    color: #2f2fffff;
 }
 
 .dark {
@@ -120,12 +120,17 @@ body {
     justify-content: center;
 
     display: grid;
-    grid-template-rows: auto auto;
+    grid-template-rows: auto;
     grid-template-columns: 25vw 50vw;
     grid-template-areas:
-        'pfp article'
         'bio article';
     gap: 1em;
+}
+
+#middleLeftContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .w95box {
@@ -191,12 +196,10 @@ body {
     outline-style: inset;
 }
 
-#middlePFP {
-    grid-area: pfp;
-}
-
-#middleBio {
+#middleLeft {
+    /* cursor: grab; */
     grid-area: bio;
+    margin-bottom: 1em;
 }
 
 #middleArticle {
@@ -212,16 +215,17 @@ body {
     
     outline-style: outset;
     outline-width: 0.125em;
+    min-height: 15vw;
 }
 
 .articleImage {
-    margin: 1.5vw;
+    margin: 1.5em 0 0 1em;
     justify-self: left;
-    align-self: center;
+    align-self: flex-start;
     width: 15vw;
     height: 15vw;
-    max-width: 100px;
-    max-height: 100px;
+    max-width: 150px;
+    max-height: 150px;
     object-fit: cover;
     outline-style: inset;
 }
@@ -229,7 +233,7 @@ body {
 .articleText {
     flex-direction: column;
     text-align: left;
-    /* align-items: flex-start; */
+    align-items: flex-start;
     /* border: 10px solid black; */
 }
 
