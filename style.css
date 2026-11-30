@@ -201,8 +201,12 @@ body {
     margin-bottom: 1em;
 }
 
-#middleArticle {
+#middleRight {
     grid-area: article;
+    margin-bottom: 1em;
+}
+
+#middleArticle {
     display: flex;
     flex-direction: column;
 }
