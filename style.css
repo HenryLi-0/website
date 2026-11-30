@@ -275,6 +275,13 @@ footer {
 
 #rockbottom {
     align-self: center;
-    padding-bottom: 3vh;
+    padding-bottom: 0vh;
     text-decoration: overline;
+}
+
+#siteversion {
+    align-self: center;
+    padding-bottom: 3vh;
+    color: #ffffff60;
+    font-size: smaller;
 }
