@@ -87,6 +87,7 @@ body {
     align-self: center;
     width: 75vw;
     height: 15vw;
+    min-height: 80px;
     object-fit: cover;
     outline-style: groove;
     outline-width: 0.25em;
