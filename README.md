@@ -11,3 +11,11 @@ Unlike my other repos, website stuff is something I'm not really familiar with (
 For this, since it's a personal site, I want it to be made by me and human ideas. By that, I mean no AI usage for any bit of it, meaning using tutorials that are at least three years old! Every line here was typed by me, which I had a pretty fun time figuring out (along with putting together the art and stuff!)!
 
 So yeah, that was the challenge! Unfortunately, no build log for this one! I'm sure the commits will be good enough though :D
+
+---
+
+### Credits:
+
+- All art (excluding fonts) made by me!
+- The font (GeistPixel) is by [The Geist Project Authors](https://github.com/vercel/geist-font)! (sourced from [google fonts](https://fonts.google.com/share?selection.family=Geist+Pixel))
+- Checkout [`/resources.md`](</resources.md>) for the full list of video/content i used to get here! Huge thanks!
