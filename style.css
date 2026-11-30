@@ -75,8 +75,9 @@ body {
     background-color: #00000044;
     background-image: url("images/bg.png"), url("images/grid.png");
     background-blend-mode: darken, multiply;
-    background-size: auto, auto;
+    background-size: cover, auto;
     background-position: top, center;
+    background-repeat: no-repeat, repeat;
     background-attachment: fixed, scroll;
 
     /* height: 5000px; */
