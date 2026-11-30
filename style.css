@@ -120,12 +120,17 @@ body {
     justify-content: center;
 
     display: grid;
-    grid-template-rows: auto auto;
+    grid-template-rows: auto;
     grid-template-columns: 25vw 50vw;
     grid-template-areas:
-        'pfp article'
         'bio article';
     gap: 1em;
+}
+
+#middleLeftContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .w95box {
@@ -191,12 +196,10 @@ body {
     outline-style: inset;
 }
 
-#middlePFP {
-    grid-area: pfp;
-}
-
-#middleBio {
+#middleLeft {
+    /* cursor: grab; */
     grid-area: bio;
+    margin-bottom: 1em;
 }
 
 #middleArticle {
